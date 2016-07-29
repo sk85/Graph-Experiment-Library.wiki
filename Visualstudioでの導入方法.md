@@ -1,4 +1,3 @@
-# Visualstudioでの導入方法
 ## Visualstudioのインストール
 このコード群はVisualstudio2015 update3(2016/07/30現在最新)で開発されています。
 Visualstudio自体にバグがあることもあるので最新版での開発をおすすめします。<br>
