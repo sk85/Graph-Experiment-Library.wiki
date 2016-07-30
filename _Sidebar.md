@@ -1,3 +1,3 @@
-* [１．Visualstudioでの導入方法](https://github.com/sk85/Graph-Experiment-Library/wiki/%EF%BC%91%EF%BC%8EVisualstudio%E3%81%A7%E3%81%AE%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)
-* [２．パンケーキグラフの直径を計算しよう](https://github.com/sk85/Graph-Experiment-Library/wiki/%EF%BC%92%EF%BC%8E%E3%83%91%E3%83%B3%E3%82%B1%E3%83%BC%E3%82%AD%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E7%9B%B4%E5%BE%84%E3%82%92%E8%A8%88%E7%AE%97%E3%81%97%E3%82%88%E3%81%86)
-* [サイドバーの編集](https://github.com/sk85/Graph-Experiment-Library/wiki/_Sidebar_Edit)
+## チュートリアル 
+1. [Visualstudioでの導入方法](https://github.com/sk85/Graph-Experiment-Library/wiki/%EF%BC%91%EF%BC%8EVisualstudio%E3%81%A7%E3%81%AE%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)
+2. [パンケーキグラフの直径を計算しよう](https://github.com/sk85/Graph-Experiment-Library/wiki/%EF%BC%92%EF%BC%8E%E3%83%91%E3%83%B3%E3%82%B1%E3%83%BC%E3%82%AD%E3%82%B0%E3%83%A9%E3%83%95%E3%81%AE%E7%9B%B4%E5%BE%84%E3%82%92%E8%A8%88%E7%AE%97%E3%81%97%E3%82%88%E3%81%86)
